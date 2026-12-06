@@ -1,0 +1,1 @@
+g++ -shared -static-libstdc++ -static-libgcc -O3 -o src\main\resources\native\native.dll tools\native\C-development-folder\*.cpp
